@@ -1,2 +1,9 @@
 .mcp.json
 .env
+venv/
+__pycache__/
+*.pyc
+.env.production
+node_modules/
+dist/
+.vercel/

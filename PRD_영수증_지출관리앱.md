@@ -1056,10 +1056,10 @@ receipt-tracker/
 
 | # | 작업 | 산출물 | 우선도 |
 |---|------|--------|--------|
-| 1-1 | GitHub 레포지토리 생성 및 `.gitignore` 설정 | `receipt-tracker` 레포 | Must |
-| 1-2 | 프로젝트 디렉토리 구조 생성 | `backend/`, `frontend/` 폴더 | Must |
-| 1-3 | `.env` 파일 생성 및 `UPSTAGE_API_KEY` 등록 | `.env`, `.env.example` | Must |
-| 1-4 | Python 가상환경 생성 및 패키지 설치 | `venv/`, `requirements.txt` | Must |
+| 1-1 | GitHub 레포지토리 생성 및 `.gitignore` 설정 | `receipt-tracker` 레포 | Must | ✅ |
+| 1-2 | 프로젝트 디렉토리 구조 생성 | `backend/`, `frontend/` 폴더 | Must | ✅ |
+| 1-3 | `.env` 파일 생성 및 `UPSTAGE_API_KEY` 등록 | `.env`, `.env.example` | Must | ✅ |
+| 1-4 | Python 가상환경 생성 및 패키지 설치 | `venv/`, `requirements.txt` | Must | ✅ |
 
 #### requirements.txt
 
@@ -1077,10 +1077,10 @@ python-dotenv==1.0.1
 > Upstage Information Extraction API는 OpenAI SDK로 `base_url`만 변경하여 직접 호출하므로 LangChain 불필요.
 
 #### 완료 기준
-- [ ] 가상환경 폴더 venv가 생성되어 있고, 패키지가 설치되어 있다
-- [ ] `uvicorn backend.main:app --reload` 실행 시 FastAPI 서버가 정상 기동된다
-- [ ] `http://localhost:8000/docs` Swagger UI가 열린다
-- [ ] `.env` 파일이 `.gitignore`에 포함되어 있다
+- [x] 가상환경 폴더 venv가 생성되어 있고, 패키지가 설치되어 있다.
+- [x] 서버가 잘 동작하는지 테스트 하는 Health Check 기능이 반드시 작성되어 있어야 한다.
+- [x] `uvicorn backend.main:app --reload` 실행 시 FastAPI 서버가 정상 기동되는지 확인하고, 서버를 기동한다.
+- [x] `http://localhost:8000/docs` Swagger UI화면을 브라우저에서 확인한다.
 
 ---
 
